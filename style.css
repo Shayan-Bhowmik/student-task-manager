@@ -170,22 +170,31 @@ select {
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  color: rgba(226, 232, 240, 0.7);
+  color: var(--muted);
 }
 
 .theme-dropdown {
   min-width: 11rem;
   padding: 0.85rem 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--surface-strong);
   color: var(--text);
   cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
 }
 
 .theme-dropdown:focus {
-  outline: 2px solid rgba(255, 255, 255, 0.55);
+  outline: 2px solid var(--primary-strong);
   outline-offset: 2px;
+}
+
+/* Ensure option text/background follow the current theme variables */
+.theme-dropdown option,
+.theme-dropdown optgroup {
+  background: var(--surface-strong);
+  color: var(--text);
 }
 
 .container {
